@@ -1,0 +1,75 @@
+Issue Type,Summary,Epic Name,Epic Link,Description,Priority,Story Points,Labels
+Epic,Browse and Search,Browse and Search,,Epic for Browse and Search features in Online Grocery Delivery app.,High,,Set1
+Epic,Cart and Checkout,Cart and Checkout,,Epic for Cart and Checkout features in Online Grocery Delivery app.,High,,Set1
+Epic,Delivery Tracking,Delivery Tracking,,Epic for Delivery Tracking features in Online Grocery Delivery app.,High,,Set1
+Story,US-01 - Browse groceries by category,,Browse and Search,"US-01: As a customer, I want to browse groceries by category, so that I can find items without typing full product names.
+
+MoSCoW: Must Have
+Notes: Category list + product grid",Highest,3,Must-Have
+Story,US-02 - Search products by keyword,,Browse and Search,"US-02: As a customer, I want to search products by keyword, so that I can quickly locate specific brands or items.
+
+MoSCoW: Must Have
+Notes: Search bar with matching results
+
+Acceptance Criteria:
+Given customer is on home screen
+When customer searches 'Milk'
+Then matching products with price and stock appear within 2 seconds.",Highest,3,Must-Have
+Story,"US-05 - Add, update, and remove cart items",,Cart and Checkout,"US-05: As a customer, I want to add, update, and remove grocery items in my cart, so that I can review my order before paying.
+
+MoSCoW: Must Have
+Notes: Reference story: standard cart CRUD + stock check
+
+Acceptance Criteria:
+1) Positive: Adding in-stock item updates cart subtotal.
+2) Negative: Out-of-stock item is blocked with 'Item currently out of stock'.",Highest,2,Must-Have
+Story,US-06 - Select delivery time slot at checkout,,Cart and Checkout,"US-06: As a customer, I want to choose a convenient delivery time slot during checkout, so that groceries arrive when someone is home.
+
+MoSCoW: Must Have
+Notes: Slot availability validation needed
+
+Acceptance Criteria:
+Given items in cart
+When customer picks an available 2-hour delivery slot
+Then slot is reserved and shown on summary.",Highest,3,Must-Have
+Story,US-08 - Pay via UPI/card with confirmation,,Cart and Checkout,"US-08: As a customer, I want to pay for my order using UPI or card and get an instant payment confirmation or failure message, so that my order is confirmed safely.
+
+MoSCoW: Must Have
+Notes: Payment gateway + failure handling
+
+Acceptance Criteria:
+1) Positive: Valid payment marks order Confirmed.
+2) Negative: Gateway failure leaves cart intact and shows retry message.",Highest,5,Must-Have
+Story,US-09 - View live order status updates,,Delivery Tracking,"US-09: As a customer, I want to view live order status updates from packed to delivered, so that I know when my order will arrive.
+
+MoSCoW: Must Have
+Notes: Status timeline from packed to delivered
+
+Acceptance Criteria:
+Given confirmed order
+When store packs and dispatches
+Then status updates from Confirmed -> Packed -> Out for Delivery with timestamps.",Highest,3,Must-Have
+Story,US-10 - View delivery partner queue and addresses,,Delivery Tracking,"US-10: As a delivery partner, I want to view my assigned delivery queue with customer addresses, so that I can plan my route.
+
+MoSCoW: Must Have
+Notes: Rider view of assigned orders",Highest,3,Must-Have
+Story,US-11 - Mark order delivered with OTP/photo,,Delivery Tracking,"US-11: As a delivery partner, I want to mark an order as delivered with a photo or OTP confirmation, so that completion is recorded accurately.
+
+MoSCoW: Must Have
+Notes: OTP/photo proof verification",Highest,5,Must-Have
+Story,US-03 - Filter products by price and availability,,Browse and Search,"US-03: As a customer, I want to filter products by price range and stock availability, so that I only see items I can buy right now.
+
+MoSCoW: Should Have
+Notes: Improves search experience",High,3,Should-Have
+Story,"US-04 - View product price, weight, and details",,Browse and Search,"US-04: As a customer, I want to view product price, weight, expiry info, and nutrition details on a product page, so that I can decide whether to buy it.
+
+MoSCoW: Should Have
+Notes: Product detail screen",High,2,Should-Have
+Story,US-07 - Apply promo code at checkout,,Cart and Checkout,"US-07: As a customer, I want to apply a valid promo code at checkout, so that I receive the promotional discount on my order.
+
+MoSCoW: Could Have
+Notes: Discount validation and expiry check",Medium,3,Could-Have
+Story,US-12 - Alert store manager on delayed order,,Delivery Tracking,"US-12: As a store manager, I want to get an alert when an order is delayed past its slot, so that I can contact the rider or customer.
+
+MoSCoW: Won't Have (Sprint 1)
+Notes: Deferred to later sprint after core flow",Low,5,Won't-Have
